@@ -1,0 +1,6 @@
+{
+  "name": "India Explorer",
+  "description": "India Tourism Explorer: interactive India map, live weather, Wikimedia photos, offline Room storage, and Gemini AI travel concierge & itinerary planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

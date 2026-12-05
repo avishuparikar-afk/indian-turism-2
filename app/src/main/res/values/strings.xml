@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">India Explorer</string>
+    <string name="app_tagline">Discover · Explore · Plan</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_ai_planner">Plan &amp; AI</string>
+    <string name="nav_saved">Saved</string>
+    <string name="search_india_hint">Search cities, states, or monuments…</string>
+    <string name="action_view_details">Explore</string>
+    <string name="action_directions">Directions</string>
+    <string name="action_ask_ai">Ask AI Guide</string>
+    <string name="action_open_maps">Turn-by-Turn</string>
+    <string name="action_save_trip">Save Offline</string>
+    <string name="action_retry">Retry</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_search">Search India</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_my_location">Center on my location</string>
+    <string name="cd_reset_india">Reset view to all of India</string>
+    <string name="cd_nearby_places">Show nearby attractions</string>
+    <string name="cd_toggle_favorite">Toggle favorite</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_delete_trip">Delete saved trip</string>
+    <string name="empty_favorites_title">Your India Journal Awaits</string>
+    <string name="empty_favorites_subtitle">Tap the heart on any heritage fort, beach, or temple to save it for offline access.</string>
+    <string name="empty_trips_title">No Saved Itineraries Yet</string>
+    <string name="empty_trips_subtitle">Use the AI Planner to craft a day-by-day India trip and keep it right here offline.</string>
+</resources>
